@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frango Assado Bady | Frango Assado em Bady Bassitt/SP</title>
+<meta name="description" content="Frango Assado Bady, em Bady Bassitt/SP. Monte seu pedido no cardápio e envie direto no WhatsApp. Pagamento por Pix.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<style>
+:root{--ink:#1c1510;--ink-d:#120d09;--ink-m:#2e2115;--fire:#e8590c;--amber:#f08c1e;--gold:#d9a441;--ivory:#faf6ef;--cream:#f3ead9;--mut:#6f6257;--line:#e2d6c2}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;color:var(--ink);background:var(--ivory);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.12;color:var(--ink)}
+h1 em,h2 em{font-style:italic;font-weight:500;color:var(--fire)}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:var(--fire)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;font-weight:700;font-size:16px;padding:16px 28px;border-radius:999px;border:0;cursor:pointer;transition:.25s}
+.btn:hover{background:var(--ink-m);transform:translateY(-2px)}
+.btn.fire{background:var(--fire);color:#fff}
+.btn.fire:hover{background:#d14e0a}
+.btn .wa-ic{width:20px;height:20px;flex:none}
+.micro{font-size:13px;color:var(--mut);margin-top:12px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pill{font-size:13px;font-weight:700;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 16px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:var(--ink);border-bottom:1px solid rgba(217,164,65,.35)}
+.hd{display:flex;align-items:center;justify-content:space-between;padding:12px 24px;gap:16px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{height:52px;width:auto;border-radius:8px}
+.brand b{font-family:'Fraunces',serif;font-size:19px;color:#faf6ef;display:block;line-height:1.1}
+.brand span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.menu-btn{display:none;background:none;border:1px solid rgba(217,164,65,.5);color:var(--ivory);border-radius:10px;padding:9px 12px;font-size:15px;cursor:pointer}
+nav{display:flex;gap:26px;font-weight:600;font-size:14px;color:#efe6d6}
+nav a:hover{color:var(--gold)}
+.hd .btn{padding:12px 22px;font-size:14px}
+/* hero */
+.hero{padding:72px 0 64px;background:linear-gradient(180deg,#f3ead9 0%,var(--ivory) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(38px,4.6vw,58px);margin:18px 0 10px}
+.hero .sub{font-size:20px;font-weight:800;color:var(--ink);line-height:1.35}
+.hero p.lead{font-size:17px;color:var(--mut);margin-top:14px;max-width:560px}
+.hero .cta-row{margin-top:30px}
+.brand-tile{background:var(--ink);border:1px solid rgba(217,164,65,.4);border-radius:24px;padding:30px 28px;box-shadow:0 24px 60px rgba(28,21,16,.25)}
+.brand-tile img{width:100%;border-radius:12px}
+.brand-tile .tag{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:800;margin-top:20px}
+.brand-tile p{font-size:15px;color:#c9bcab;margin-top:10px}
+.brand-tile .who{margin-top:18px;padding-top:16px;border-top:1px solid rgba(217,164,65,.3);font-size:14px;color:#c9bcab}
+.brand-tile .who b{color:#faf6ef}
+/* sections */
+section{padding:76px 0}
+.sec-head{max-width:680px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(30px,3.4vw,42px);margin-top:12px}
+.sec-head p{color:var(--mut);margin-top:12px;font-size:17px}
+/* dor */
+.dor{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--ivory);border:1px solid var(--line);border-radius:20px;padding:28px}
+.card .n{font-family:'Fraunces',serif;font-size:15px;color:var(--fire);font-weight:700}
+.card h3{font-size:21px;margin:10px 0 8px}
+.card p{font-size:15px;color:var(--mut)}
+/* cardapio */
+.areas{background:var(--ink);color:#efe6d6}
+.areas h2{color:#fff}
+.areas h2 em{color:var(--amber)}
+.areas .sec-head p{color:#b9ab98}
+.grupo{margin-bottom:44px}
+.grupo:last-of-type{margin-bottom:0}
+.grupo-head{display:flex;align-items:baseline;gap:16px;border-top:1px solid rgba(217,164,65,.28);padding-top:26px;margin-bottom:22px}
+.grupo-head .num{font-family:'Fraunces',serif;font-size:40px;color:var(--gold);line-height:1}
+.grupo-head h3{color:#fff;font-size:26px}
+.grupo-head span{color:#b9ab98;font-size:14px}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.item{background:#fff;color:var(--ink);border-radius:20px;padding:24px;display:flex;flex-direction:column}
+.item h4{font-family:'Fraunces',serif;font-size:21px;line-height:1.2}
+.item p{font-size:14px;color:var(--mut);margin-top:8px;flex:1}
+.item .price{font-family:'Fraunces',serif;font-size:24px;font-weight:700;color:var(--fire);margin-top:16px}
+.stepper{display:flex;align-items:center;gap:14px;margin-top:16px}
+.stepper button{width:40px;height:40px;border-radius:50%;border:2px solid var(--ink);background:#fff;font-size:20px;font-weight:800;color:var(--ink);cursor:pointer;line-height:1;transition:.2s}
+.stepper button:hover{background:var(--ink);color:#fff}
+.stepper .qty{font-size:19px;font-weight:800;min-width:26px;text-align:center}
+.stepper .add-note{font-size:13px;color:var(--mut);font-weight:700}
+/* carrinho */
+.cart{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;margin-top:44px;color:var(--ink)}
+.cart h3{font-size:24px;margin-bottom:4px}
+.cart .cart-sub{font-size:14px;color:var(--mut);margin-bottom:20px}
+.cart-empty{color:var(--mut);font-size:15px;padding:14px 0}
+.cart-line{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.cart-line .cl-name{font-weight:700}
+.cart-line .cl-qty{color:var(--mut);font-size:14px}
+.cart-line .cl-total{font-weight:800;white-space:nowrap}
+.cart-line .cl-rm{background:none;border:0;color:var(--fire);font-weight:800;cursor:pointer;font-size:14px;padding:4px 8px}
+.cart-total{display:flex;justify-content:space-between;align-items:center;padding:18px 0 6px;font-size:19px}
+.cart-total b{font-family:'Fraunces',serif;font-size:26px;color:var(--fire)}
+.cart label{display:block;font-size:13px;font-weight:700;color:var(--ink);margin:14px 0 6px}
+.cart input{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 14px;font:inherit;font-size:15px;background:var(--ivory);color:var(--ink)}
+.cart .btn{width:100%;justify-content:center;margin-top:20px}
+.cart .pix-note{text-align:center;font-size:13px;color:var(--mut);margin-top:12px}
+/* sobre / como funciona */
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.arch{border-radius:999px 999px 24px 24px;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 60px rgba(28,21,16,.16);max-width:440px;margin:0 auto}
+.mono-arch{background:linear-gradient(180deg,var(--ink) 0%,var(--ink-d) 100%);aspect-ratio:4/5;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:32px;color:#faf6ef}
+.mono-arch .flame{font-size:56px;line-height:1}
+.mono-arch .mono{font-family:'Fraunces',Georgia,serif;font-size:110px;font-weight:700;line-height:1.05;margin-top:8px;color:var(--amber)}
+.mono-arch .rule{width:64px;height:2px;background:var(--fire);margin:22px auto}
+.mono-arch .nm{font-family:'Fraunces',Georgia,serif;font-size:21px;letter-spacing:.08em}
+.mono-arch .rl{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-top:10px}
+.sobre h2{font-size:clamp(30px,3.4vw,42px);margin:12px 0 16px}
+.sobre p{color:var(--mut);font-size:16px;margin-bottom:14px}
+.sobre p b{color:var(--ink)}
+.sobre .quote{font-family:'Fraunces',Georgia,serif;font-size:22px;font-style:italic;color:var(--ink);border-left:3px solid var(--fire);padding-left:18px;margin:22px 0}
+.info-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin-top:22px}
+.info-card div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.info-card div:last-child{border-bottom:0}
+.info-card b{color:var(--ink)}
+.info-card span{text-align:right;color:var(--mut)}
+/* diferenciais */
+.diff{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.diff-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.diff-item{padding:26px 22px;border:1px solid var(--line);border-radius:20px;background:var(--ivory)}
+.diff-item .ic{width:46px;height:46px;border-radius:12px;background:var(--ink);color:var(--gold);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.diff-item .ic svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.diff-item h3{font-size:19px;margin-bottom:8px}
+.diff-item p{font-size:14px;color:var(--mut)}
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:st}
+.step{position:relative;padding-top:56px}
+.step::before{counter-increment:st;content:"0" counter(st);position:absolute;top:0;left:0;font-family:'Fraunces',serif;font-size:40px;color:var(--fire);font-weight:600}
+.step h3{font-size:19px;margin-bottom:8px}
+.step p{font-size:15px;color:var(--mut)}
+/* faq */
+.faq{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.faq-list{max-width:780px}
+.faq-item{border:1px solid var(--line);border-radius:16px;background:var(--ivory);margin-bottom:12px;overflow:hidden}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:none;border:0;cursor:pointer;padding:20px 22px;font:inherit;font-size:17px;font-weight:700;color:var(--ink);text-align:left}
+.faq-q .plus{font-family:'Fraunces',serif;font-size:26px;color:var(--fire);line-height:1;flex:none;transition:.25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 22px 20px;font-size:15px;color:var(--mut)}
+/* contato */
+.contato{background:var(--ink);color:#efe6d6}
+.contato h2{color:#fff}
+.contato h2 em{color:var(--amber)}
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.c-item{padding:18px 0;border-bottom:1px solid rgba(217,164,65,.25)}
+.c-item b{display:block;color:var(--gold);font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px}
+.c-item span{font-size:17px;color:#f2ead6}
+.c-item a{color:#f2ead6}
+.c-item a:hover{color:var(--gold)}
+.pix-box{background:#fff;border-radius:22px;padding:30px;color:var(--ink)}
+.pix-box h3{font-size:22px;margin-bottom:6px}
+.pix-box p{font-size:14px;color:var(--mut);margin-bottom:20px}
+.pix-box .btn{width:100%;justify-content:center}
+/* cta final */
+.cta-final{text-align:center;padding:84px 0}
+.cta-final h2{font-size:clamp(32px,3.8vw,46px);max-width:720px;margin:14px auto 12px}
+.cta-final p{color:var(--mut);max-width:560px;margin:0 auto 28px;font-size:17px}
+/* footer */
+footer{background:var(--ink-d);color:#9d8f80;padding:44px 0 28px;font-size:14px}
+.ft-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{color:#f2ead6;font-family:'Fraunces',serif;font-size:18px}
+.foot-brand img{height:64px;width:auto;border-radius:8px;margin-bottom:12px}
+.ft-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:20px;text-align:center;font-size:13px}
+/* wa float */
+.wa-float{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,0,0,.28);z-index:60}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+.wa-ic{width:20px;height:20px;flex:none}
+@media(max-width:900px){
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--ink);flex-direction:column;padding:18px 24px;gap:16px;border-bottom:1px solid rgba(217,164,65,.35)}
+nav.open{display:flex}
+.menu-btn{display:block}
+.hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr;gap:40px}
+.cards,.diff-grid,.steps,.menu-grid{grid-template-columns:1fr 1fr}
+section{padding:56px 0}
+.hero{padding:52px 0 48px}
+}
+@media(max-width:560px){
+.cards,.diff-grid,.steps,.menu-grid{grid-template-columns:1fr}
+.hd .btn{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#topo" aria-label="Frango Assado Bady">
+      <img src="logo-mark.svg" alt="Logotipo Frango Assado Bady">
+      <span><b>Frango Assado Bady</b><span>Bady Bassitt &middot; SP</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">Menu</button>
+    <nav id="mainNav">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#como">Como funciona</a>
+      <a href="#faq">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn fire" href="https://wa.me/5517992376481?text=Ol%C3%A1%2C%20Frango%20Assado%20Bady%2C%20tudo%20bem%3F%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Pedir no WhatsApp</span></a>
+  </div>
+</header>
+
+<main id="topo">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Frango Assado &middot; Bady Bassitt/SP</span>
+      <h1>Frango assado no ponto, <em>direto na sua casa.</em></h1>
+      <p class="sub">Monte seu pedido no cardápio e envie direto no WhatsApp, sem aplicativo e sem cadastro.</p>
+      <p class="lead">O Frango Assado Bady é de Bady Bassitt/SP. Frango recheado, meio frango, coxa, costelas e porções, tudo com preço fechado no cardápio. Você escolhe, monta o pedido e manda no WhatsApp.</p>
+      <div class="cta-row">
+        <a class="btn fire" href="#cardapio"><span>Montar meu pedido</span></a>
+        <p class="micro">Pedido direto no WhatsApp. Pagamento por Pix.</p>
+      </div>
+      <div class="pills">
+        <span class="pill">Frango recheado R$ 49,90</span>
+        <span class="pill">Costelas a partir de R$ 49,90</span>
+        <span class="pill">Porções R$ 10,00</span>
+      </div>
+    </div>
+    <div class="brand-tile">
+      <img src="logo-fb.svg" alt="Frango Assado Bady, monograma FB">
+      <div class="tag">Frango Assado &middot; Bady Bassitt/SP</div>
+      <p>Frango recheado, meio frango, coxa, costelas e porções. Peça pelo WhatsApp e pague por Pix.</p>
+      <div class="who"><b>Frango Assado Bady</b><br>WhatsApp (17) 99237-6481<br>Instagram @frangoassadobady</div>
+    </div>
+  </div>
+</section>
+
+<section class="dor" id="dor">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">A fome não espera</span>
+      <h2>Almoço ou jantar <em>resolvido.</em></h2>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <span class="n">01</span>
+        <h3>Sem tempo de cozinhar</h3>
+        <p>O dia foi corrido, a cozinha está fechada e todo mundo com fome. Um frango assado resolve a refeição sem louça e sem demora.</p>
+      </div>
+      <div class="card">
+        <span class="n">02</span>
+        <h3>Reunião de última hora</h3>
+        <p>Gente chegando em casa e nada pronto. Frango recheado inteiro e porções para acompanhar resolvem a mesa sem estresse.</p>
+      </div>
+      <div class="card">
+        <span class="n">03</span>
+        <h3>Vontade de costela</h3>
+        <p>Quando a vontade é de costela assada, não tem atalho. Costela bovina e costela suína, com preço fechado no cardápio.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="areas" id="cardapio">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Cardápio</span>
+      <h2>Escolha, monte o pedido e <em>envie no WhatsApp.</em></h2>
+      <p>Toque em + para adicionar cada item ao pedido. O total aparece na hora e o pedido chega pronto no WhatsApp.</p>
+    </div>
+
+    <div class="grupo">
+      <div class="grupo-head"><span class="num">01</span><h3>Frangos</h3><span>Assados, prontos para a mesa</span></div>
+      <div class="menu-grid">
+        <div class="item" data-id="frango-inteiro" data-name="Frango recheado inteiro" data-price="49.90">
+          <h4>Frango recheado inteiro</h4>
+          <p>O frango inteiro, recheado, assado no ponto. Serve bem a família toda.</p>
+          <span class="price">R$ 49,90</span>
+          <div class="stepper"><button type="button" class="minus" aria-label="Diminuir quantidade">&minus;</button><span class="qty">0</span><button type="button" class="plus" aria-label="Aumentar quantidade">+</button><span class="add-note">Adicionar</span></div>
+        </div>
+        <div class="item" data-id="meio-frango" data-name="Meio frango" data-price="25.00">
+          <h4>Meio frango</h4>
+          <p>Meio frango assado, ideal para uma refeição.</p>
+          <span class="price">R$ 25,00</span>
+          <div class="stepper"><button type="button" class="minus" aria-label="Diminuir quantidade">&minus;</button><span class="qty">0</span><button type="button" class="plus" aria-label="Aumentar quantidade">+</button><span class="add-note">Adicionar</span></div>
+        </div>
+        <div class="item" data-id="coxa" data-name="Coxa" data-price="10.00">
+          <h4>Coxa</h4>
+          <p>Coxa assada, porção individual.</p>
+          <span class="price">R$ 10,00</span>
+          <div class="stepper"><button type="button" class="minus" aria-label="Diminuir quantidade">&minus;</button><span class="qty">0</span><button type="button" class="plus" aria-label="Aumentar quantidade">+</button><span class="add-note">Adicionar</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grupo">
+      <div class="grupo-head"><span class="num">02</span><h3>Costelas</h3><span>Assadas, com preço fechado</span></div>
+      <div class="menu-grid">
+        <div class="item" data-id="costela-bovina" data-name="Costela bovina" data-price="59.90">
+          <h4>Costela bovina</h4>
+          <p>Costela bovina assada.</p>
+          <span class="price">R$ 59,90</span>
+          <div class="stepper"><button type="button" class="minus" aria-label="Diminuir quantidade">&minus;</button><span class="qty">0</span><button type="button" class="plus" aria-label="Aumentar quantidade">+</button><span class="add-note">Adicionar</span></div>
+        </div>
+        <div class="item" data-id="costela-suina" data-name="Costela suína" data-price="49.90">
+          <h4>Costela suína</h4>
+          <p>Costela suína assada.</p>
+          <span class="price">R$ 49,90</span>
+          <div class="stepper"><button type="button" class="minus" aria-label="Diminuir quantidade">&minus;</button><span class="qty">0</span><button type="button" class="plus" aria-label="Aumentar quantidade">+</button><span class="add-note">Adicionar</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grupo">
+      <div class="grupo-head"><span class="num">03</span><h3>Porções</h3><span>Para acompanhar</span></div>
+      <div class="menu-grid">
+        <div class="item" data-id="porcoes" data-name="Porções" data-price="10.00">
+          <h4>Porções</h4>
+          <p>Porção para acompanhar o frango.</p>
+          <span class="price">R$ 10,00</span>
+          <div class="stepper"><button type="button" class="minus" aria-label="Diminuir quantidade">&minus;</button><span class="qty">0</span><button type="button" class="plus" aria-label="Aumentar quantidade">+</button><span class="add-note">Adicionar</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cart" id="carrinho">
+      <h3>Seu pedido</h3>
+      <p class="cart-sub">Os itens que você adicionar aparecem aqui, com o total. Depois é só enviar no WhatsApp.</p>
+      <div id="cartItems"><p class="cart-empty">Nenhum item ainda. Toque em + no cardápio para montar seu pedido.</p></div>
+      <div class="cart-total" id="cartTotal" style="display:none"><span>Total</span><b id="totalValue">R$ 0,00</b></div>
+      <label for="cNome">Seu nome</label>
+      <input id="cNome" type="text" placeholder="Como posso te chamar?">
+      <button class="btn fire" id="orderBtn" type="button"><svg class="wa-ic" viewBox="0 0 32 32" fill="#fff"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg><span>Pedir no WhatsApp</span></button>
+      <p class="pix-note">Pagamento por Pix. Os detalhes do pedido são combinados no WhatsApp.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sobre" id="como">
+  <div class="wrap sobre-grid">
+    <div class="arch"><div class="mono-arch"><svg width="58" height="58" viewBox="0 0 24 24" fill="#f08c1e" aria-hidden="true"><path d="M12 2.5c.8 2.6-.4 4.6-1.8 6.3-.9 1.1-2 2.2-2 3.9 0 1.2.5 2.3 1.3 3.1.3-1 .9-1.9 1.9-2.4.2 1.6 1 3 2.4 3.9.9.6 2 1 3.1.9-.3 1.5-1.4 2.8-2.9 3.4 2.9-.4 5-2.9 5-5.9 0-3.2-2.4-5.3-4-7.3-1.2-1.5-2.3-3-3-5.9z"/></svg><span class="mono">FB</span><span class="rule"></span><span class="nm">FRANGO ASSADO BADY</span><span class="rl">Bady Bassitt &middot; SP</span></div></div>
+    <div>
+      <span class="eyebrow">Como funciona</span>
+      <h2>Pedir é simples, <em>do jeito certo.</em></h2>
+      <p>O <b>Frango Assado Bady</b> é de Bady Bassitt/SP. O pedido é feito aqui no cardápio e enviado direto no WhatsApp, com tudo organizado: itens, quantidades e total.</p>
+      <p>Sem aplicativo para baixar, sem cadastro e sem espera em ligação. Você monta o pedido, envia e combina os detalhes no WhatsApp.</p>
+      <p class="quote">Frango assado no ponto, direto na sua casa.</p>
+      <div class="info-card">
+        <div><b>WhatsApp</b><span><a href="https://wa.me/5517992376481" target="_blank" rel="noopener">(17) 99237-6481</a></span></div>
+        <div><b>Instagram</b><span>@frangoassadobady</span></div>
+        <div><b>Cidade</b><span>Bady Bassitt/SP</span></div>
+        <div><b>Pagamento</b><span>Pix</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="diff">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Por que pedir aqui</span>
+      <h2>Direto, sem <em>complicação.</em></h2>
+    </div>
+    <div class="diff-grid">
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <h3>Pedido no WhatsApp</h3>
+        <p>O pedido chega organizado no WhatsApp do negócio, com itens, quantidades e total.</p>
+      </div>
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+        <h3>Pagamento por Pix</h3>
+        <p>Simples e direto. O pagamento é feito por Pix, combinado no WhatsApp.</p>
+      </div>
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></div>
+        <h3>Preço fechado</h3>
+        <p>Todos os preços estão no cardápio. O total aparece antes de você enviar o pedido.</p>
+      </div>
+      <div class="diff-item">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Sem aplicativo</h3>
+        <p>Nada para baixar e nenhum cadastro. É só escolher, montar e enviar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Do cardápio ao WhatsApp, <em>em 3 passos.</em></h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>Escolha no cardápio</h3>
+        <p>Veja os frangos, as costelas e as porções, com o preço de cada item.</p>
+      </div>
+      <div class="step">
+        <h3>Monte o pedido</h3>
+        <p>Toque em + para adicionar a quantidade de cada item. O total aparece na hora.</p>
+      </div>
+      <div class="step">
+        <h3>Envie no WhatsApp</h3>
+        <p>Toque em Pedir no WhatsApp e o pedido chega pronto, com o total e o pagamento por Pix.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2>Perguntas que todo mundo <em>faz.</em></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" type="button">Como faço o pedido?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Escolha os itens no cardápio, toque em + para ajustar a quantidade e depois toque em Pedir no WhatsApp. O pedido chega pronto no WhatsApp do Frango Assado Bady, com itens, quantidades e total.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">Como pago o pedido?<span class="plus">+</span></button>
+        <div class="faq-a"><p>O pagamento é por Pix. Depois de enviar o pedido no WhatsApp, os detalhes do pagamento são combinados por lá.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">Preciso baixar algum aplicativo?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Não. O pedido é feito aqui mesmo, no cardápio, e enviado pelo WhatsApp. Não precisa baixar nada nem fazer cadastro.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">Posso mudar a quantidade depois de adicionar?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Sim. Use os botões + e - em cada item para ajustar a quantidade. O total é atualizado na hora, e você pode remover um item zerando a quantidade dele.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">Como combino a entrega do pedido?<span class="plus">+</span></button>
+        <div class="faq-a"><p>Os detalhes do pedido são combinados no WhatsApp, direto com o Frango Assado Bady, depois que o pedido é enviado por aqui.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap contato-grid">
+    <div>
+      <span class="eyebrow">Contato</span>
+      <h2>Peça pelo <em>WhatsApp.</em></h2>
+      <div style="margin-top:26px">
+        <div class="c-item"><b>WhatsApp</b><span><a href="https://wa.me/5517992376481" target="_blank" rel="noopener">(17) 99237-6481</a></span></div>
+        <div class="c-item"><b>Instagram</b><span>@frangoassadobady</span></div>
+        <div class="c-item"><b>Cidade</b><span>Bady Bassitt/SP</span></div>
+        <div class="c-item"><b>Pagamento</b><span>Pix</span></div>
+      </div>
+    </div>
+    <div class="pix-box">
+      <h3>Monte seu pedido no cardápio</h3>
+      <p>O pedido chega pronto no WhatsApp, com itens, quantidades e total. Pagamento por Pix.</p>
+      <a class="btn fire" href="#cardapio"><span>Ver o cardápio</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="wrap">
+    <span class="eyebrow">Frango Assado &middot; Bady Bassitt/SP</span>
+    <h2>Frango assado no ponto, <em>direto na sua casa.</em></h2>
+    <p>Monte seu pedido no cardápio e envie direto no WhatsApp. Pagamento por Pix.</p>
+    <a class="btn fire" href="#cardapio"><span>Montar meu pedido</span></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-grid">
+      <div class="foot-brand"><img src="logo-mark.svg" alt="Logotipo Frango Assado Bady"><br><b>Frango Assado Bady</b><br>Frango Assado<br>Bady Bassitt/SP</div>
+      <div>WhatsApp (17) 99237-6481<br>Instagram @frangoassadobady</div>
+      <div>Pagamento por Pix</div>
+    </div>
+    <div class="ft-bottom">© 2026 Frango Assado Bady. Site de demonstração.</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5517992376481?text=Ol%C3%A1%2C%20Frango%20Assado%20Bady%2C%20tudo%20bem%3F%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener" aria-label="Pedir no WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.5c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.4-.3-.4C5.4 18.6 5 17.3 5 15c0-6.1 4.9-11 11-11s11 4.9 11 11-4.9 11-11 11zm6.1-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.2-.7-.4z"/></svg></a>
+
+<script>
+var WA_NUMBER = '5517992376481';
+function fmt(v){ return 'R$ ' + v.toFixed(2).replace('.', ','); }
+var cart = {};
+function items(){ return Array.prototype.slice.call(document.querySelectorAll('.item')); }
+function refreshCart(){
+  var box = document.getElementById('cartItems');
+  var totalBox = document.getElementById('cartTotal');
+  var lines = [];
+  var total = 0;
+  items().forEach(function(el){
+    var id = el.getAttribute('data-id');
+    var q = cart[id] || 0;
+    if(q > 0){
+      var name = el.getAttribute('data-name');
+      var price = parseFloat(el.getAttribute('data-price'));
+      var line = price * q;
+      total += line;
+      lines.push('<div class="cart-line"><span><span class="cl-name">' + name + '</span> <span class="cl-qty">x' + q + '</span></span><span><span class="cl-total">' + fmt(line) + '</span> <button type="button" class="cl-rm" data-rm="' + id + '" aria-label="Remover item">Remover</button></span></div>');
+    }
+  });
+  if(lines.length === 0){
+    box.innerHTML = '<p class="cart-empty">Nenhum item ainda. Toque em + no cardápio para montar seu pedido.</p>';
+    totalBox.style.display = 'none';
+  } else {
+    box.innerHTML = lines.join('');
+    document.getElementById('totalValue').textContent = fmt(total);
+    totalBox.style.display = 'flex';
+  }
+  document.querySelectorAll('.cl-rm').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var id = btn.getAttribute('data-rm');
+      cart[id] = 0;
+      var el = document.querySelector('.item[data-id="' + id + '"]');
+      if(el){ el.querySelector('.qty').textContent = '0'; }
+      refreshCart();
+    });
+  });
+}
+items().forEach(function(el){
+  var id = el.getAttribute('data-id');
+  cart[id] = 0;
+  el.querySelector('.plus').addEventListener('click', function(){
+    cart[id]++;
+    el.querySelector('.qty').textContent = cart[id];
+    refreshCart();
+  });
+  el.querySelector('.minus').addEventListener('click', function(){
+    if(cart[id] > 0){ cart[id]--; }
+    el.querySelector('.qty').textContent = cart[id];
+    refreshCart();
+  });
+});
+document.getElementById('orderBtn').addEventListener('click', function(){
+  var nome = document.getElementById('cNome').value.trim();
+  var parts = [];
+  var total = 0;
+  items().forEach(function(el){
+    var id = el.getAttribute('data-id');
+    var q = cart[id] || 0;
+    if(q > 0){
+      var name = el.getAttribute('data-name');
+      var price = parseFloat(el.getAttribute('data-price'));
+      var line = price * q;
+      total += line;
+      parts.push(q + 'x ' + name + ' - ' + fmt(line));
+    }
+  });
+  if(parts.length === 0){
+    alert('Escolha ao menos um item do cardápio para montar seu pedido.');
+    document.getElementById('cardapio').scrollIntoView({behavior:'smooth'});
+    return;
+  }
+  var texto = 'Olá, Frango Assado Bady, tudo bem? Quero fazer um pedido:';
+  if(nome){ texto += '\nMeu nome é ' + nome + '.'; }
+  texto += '\n\n' + parts.join('\n');
+  texto += '\n\nTotal: ' + fmt(total);
+  texto += '\nPagamento: Pix';
+  window.open('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(texto), '_blank');
+});
+document.getElementById('menuBtn').addEventListener('click', function(){
+  document.getElementById('mainNav').classList.toggle('open');
+});
+document.querySelectorAll('#mainNav a').forEach(function(a){
+  a.addEventListener('click', function(){ document.getElementById('mainNav').classList.remove('open'); });
+});
+document.querySelectorAll('.faq-item').forEach(function(item){
+  item.querySelector('.faq-q').addEventListener('click', function(){
+    var ans = item.querySelector('.faq-a');
+    var open = item.classList.toggle('open');
+    ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0';
+  });
+});
+</script>
+</body>
+</html>
