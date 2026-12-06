@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+<rect width="120" height="120" rx="24" fill="#1c1510"/>
+<circle cx="60" cy="60" r="44" fill="none" stroke="#f08c1e" stroke-width="4"/>
+<text x="60" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="700" fill="#f08c1e" text-anchor="middle">FB</text>
+</svg>
